@@ -34,7 +34,7 @@ class _CatalogoCompletoState extends State<CatalogoCompleto> {
         useMaterial3: true,
         brightness: Brightness.light,
         scaffoldBackgroundColor: Colors.grey[50],
-        cardTheme: CardTheme(
+        cardTheme: CardThemeData(
           elevation: 2,
           shape: RoundedRectangleBorder(
             borderRadius: BorderRadius.circular(12),
@@ -46,7 +46,7 @@ class _CatalogoCompletoState extends State<CatalogoCompleto> {
         useMaterial3: true,
         brightness: Brightness.dark,
         scaffoldBackgroundColor: const Color(0xFF121212),
-        cardTheme: CardTheme(
+        cardTheme: CardThemeData(
           elevation: 4,
           shape: RoundedRectangleBorder(
             borderRadius: BorderRadius.circular(12),
